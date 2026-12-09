@@ -1,9 +1,9 @@
-![ArangoDB-Logo](https://www.arangodb.com/wp-content/uploads/2016/05/ArangoDB_logo_@2.png)
+![ArangoDB-Logo](https://user-images.githubusercontent.com/3998723/207981337-79d49127-48fc-4c7c-9411-8a688edca1dd.png)
 
 
 # Spring Data ArangoDB
 
-[![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.arangodb/arangodb-spring-data/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.arangodb/arangodb-spring-data)
+[![Maven Central](https://img.shields.io/maven-central/v/com.arangodb/arangodb-spring-data)](https://central.sonatype.com/artifact/com.arangodb/arangodb-spring-data)
 [![CircleCI](https://dl.circleci.com/status-badge/img/gh/arangodb/spring-data/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/gh/arangodb/spring-data/tree/main)
 
 - [Reference & Tutorial](https://docs.arangodb.com/stable/develop/integrations/spring-data-arangodb/)
