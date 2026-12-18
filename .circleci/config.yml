@@ -23,7 +23,7 @@ commands:
     parameters:
       docker-img:
         type: 'string'
-        default: 'docker.io/arangodb/enterprise:latest'
+        default: 'docker.io/arangodb/core:latest'
       topology:
         type: 'string'
         default: 'single'
@@ -116,7 +116,7 @@ jobs:
         default: 'j21'
       docker-img:
         type: 'string'
-        default: 'docker.io/arangodb/enterprise:latest'
+        default: 'docker.io/arangodb/core:latest'
       topology:
         type: 'string'
         default: 'single'
@@ -142,7 +142,7 @@ jobs:
     parameters:
       docker-img:
         type: 'string'
-        default: 'docker.io/arangodb/enterprise:latest'
+        default: 'docker.io/arangodb/core:latest'
       spring-boot-version:
         type: 'string'
         default: '4.1.1'
@@ -170,7 +170,7 @@ jobs:
     parameters:
       docker-img:
         type: 'string'
-        default: 'docker.io/arangodb/enterprise:latest'
+        default: 'docker.io/arangodb/core:latest'
     executor: 'j21'
     steps:
       - timeout
@@ -207,8 +207,8 @@ workflows:
           matrix:
             parameters:
               docker-img:
-                - 'docker.io/arangodb/enterprise:3.12'
-                - 'docker.io/arangodb/core-preview:4-nightly'
+                - 'docker.io/arangodb/enterprise:latest'
+                - 'docker.io/arangodb/core:latest'
               topology:
                 - 'single'
                 - 'cluster'
